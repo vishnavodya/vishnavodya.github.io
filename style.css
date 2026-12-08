@@ -665,7 +665,7 @@ body {
   }
 }
 
-@media (max-width: 768px) {
+@media (min-width: 0px) {
   .hamburger {
     display: flex;
   }
